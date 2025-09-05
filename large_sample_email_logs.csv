@@ -1,0 +1,101 @@
+_time,sender,recipient,subject,attachment,src_ip,message_id,headers
+2025-09-02T10:05:00+05:30,marketing@newsletter.com,hr@company.com,Meeting notes,update.zip,203.0.23.164,msgid1,Received: ...; SPF: fail
+2025-09-04T08:02:00+05:30,updates@company.com,victim@company.com,Urgent: Verify account,update.zip,203.0.47.215,msgid2,Received: ...; SPF: fail
+2025-09-01T21:20:00+05:30,support@fakems.com,dev@company.com,Your password has expired,newsletter.pdf,203.0.183.175,msgid3,Received: ...; SPF: pass
+2025-09-02T12:10:00+05:30,spoofed@bank.com,victim@company.com,Security Alert: Login Attempt,newsletter.pdf,203.0.83.91,msgid4,Received: ...; SPF: pass
+2025-09-01T15:12:00+05:30,marketing@newsletter.com,hr@company.com,Security Alert: Login Attempt,safe.docx,203.0.101.137,msgid5,Received: ...; SPF: pass
+2025-09-03T21:16:00+05:30,info@trusted.org,it@company.com,Meeting notes,safe.docx,203.0.205.253,msgid6,Received: ...; SPF: fail
+2025-09-03T07:06:00+05:30,updates@company.com,it@company.com,Action required: click here,report.docm,203.0.139.124,msgid7,Received: ...; SPF: fail
+2025-09-01T16:55:00+05:30,support@fakems.com,victim@company.com,Security Alert: Login Attempt,update.zip,203.0.180.198,msgid8,Received: ...; SPF: pass
+2025-09-04T11:59:00+05:30,info@trusted.org,employee@company.com,Click here for rewards,safe.docx,203.0.109.99,msgid9,Received: ...; SPF: fail
+2025-09-03T09:58:00+05:30,support@fakems.com,employee@company.com,Your password has expired,notes.docx,203.0.65.198,msgid10,Received: ...; SPF: fail
+2025-09-04T14:54:00+05:30,marketing@newsletter.com,dev@company.com,Weekly update,dropper.exe,203.0.66.60,msgid11,Received: ...; SPF: pass
+2025-09-01T10:05:00+05:30,updates@company.com,dev@company.com,Action required: click here,newsletter.pdf,203.0.97.218,msgid12,Received: ...; SPF: pass
+2025-09-04T07:29:00+05:30,phish@bad.com,victim@company.com,Your password has expired,notes.docx,203.0.186.89,msgid13,Received: ...; SPF: fail
+2025-09-03T11:34:00+05:30,malware@evil.net,dev@company.com,Win a free iPhone,dropper.exe,203.0.186.163,msgid14,Received: ...; SPF: fail
+2025-09-02T17:43:00+05:30,malware@evil.net,dev@company.com,Win a free iPhone,update.zip,203.0.129.215,msgid15,Received: ...; SPF: fail
+2025-09-04T05:27:00+05:30,support@fakems.com,employee@company.com,Action required: click here,notes.docx,203.0.109.36,msgid16,Received: ...; SPF: pass
+2025-09-01T09:04:00+05:30,info@trusted.org,dev@company.com,Urgent: Verify account,report.docm,203.0.173.238,msgid17,Received: ...; SPF: fail
+2025-09-02T02:01:00+05:30,updates@company.com,it@company.com,Win a free iPhone,notes.docx,203.0.190.193,msgid18,Received: ...; SPF: fail
+2025-09-04T05:18:00+05:30,support@fakems.com,victim@company.com,Urgent: Verify account,newsletter.pdf,203.0.62.17,msgid19,Received: ...; SPF: pass
+2025-09-03T07:15:00+05:30,hr@fakehr.net,hr@company.com,Action required: click here,update.zip,203.0.170.55,msgid20,Received: ...; SPF: pass
+2025-09-02T06:20:00+05:30,spoofed@bank.com,victim@company.com,Payroll update,report.docm,203.0.148.46,msgid21,Received: ...; SPF: fail
+2025-09-02T16:56:00+05:30,spoofed@bank.com,it@company.com,Security Alert: Login Attempt,newsletter.pdf,203.0.194.23,msgid22,Received: ...; SPF: pass
+2025-09-01T18:55:00+05:30,info@trusted.org,hr@company.com,Payroll update,dropper.exe,203.0.152.47,msgid23,Received: ...; SPF: pass
+2025-09-04T17:19:00+05:30,malware@evil.net,dev@company.com,Your password has expired,update.zip,203.0.88.202,msgid24,Received: ...; SPF: pass
+2025-09-04T07:20:00+05:30,updates@company.com,hr@company.com,Payroll update,notes.docx,203.0.184.225,msgid25,Received: ...; SPF: fail
+2025-09-02T09:45:00+05:30,spoofed@bank.com,finance@company.com,Click here for rewards,update.zip,203.0.211.6,msgid26,Received: ...; SPF: fail
+2025-09-02T05:43:00+05:30,malware@evil.net,it@company.com,Click here for rewards,dropper.exe,203.0.186.181,msgid27,Received: ...; SPF: fail
+2025-09-02T01:04:00+05:30,phish@bad.com,dev@company.com,Meeting notes,notes.docx,203.0.181.153,msgid28,Received: ...; SPF: fail
+2025-09-03T20:53:00+05:30,malware@evil.net,it@company.com,Click here for rewards,,203.0.84.219,msgid29,Received: ...; SPF: pass
+2025-09-01T18:19:00+05:30,support@fakems.com,finance@company.com,Security Alert: Login Attempt,safe.docx,203.0.25.6,msgid30,Received: ...; SPF: fail
+2025-09-02T14:07:00+05:30,marketing@newsletter.com,finance@company.com,Payroll update,safe.docx,203.0.194.56,msgid31,Received: ...; SPF: pass
+2025-09-03T12:27:00+05:30,phish@bad.com,dev@company.com,Payroll update,,203.0.110.238,msgid32,Received: ...; SPF: fail
+2025-09-04T07:23:00+05:30,support@fakems.com,hr@company.com,Win a free iPhone,report.docm,203.0.29.166,msgid33,Received: ...; SPF: fail
+2025-09-02T20:37:00+05:30,phish@bad.com,hr@company.com,Click here for rewards,malicious.js,203.0.185.117,msgid34,Received: ...; SPF: fail
+2025-09-01T22:01:00+05:30,spoofed@bank.com,victim@company.com,Your password has expired,invoice.exe,203.0.41.181,msgid35,Received: ...; SPF: pass
+2025-09-02T22:58:00+05:30,marketing@newsletter.com,it@company.com,Meeting notes,safe.docx,203.0.28.108,msgid36,Received: ...; SPF: fail
+2025-09-01T17:58:00+05:30,updates@company.com,finance@company.com,Weekly update,,203.0.81.180,msgid37,Received: ...; SPF: pass
+2025-09-04T01:14:00+05:30,support@fakems.com,finance@company.com,Security Alert: Login Attempt,report.docm,203.0.224.89,msgid38,Received: ...; SPF: fail
+2025-09-01T11:18:00+05:30,spoofed@bank.com,dev@company.com,Your password has expired,invoice.exe,203.0.140.232,msgid39,Received: ...; SPF: pass
+2025-09-03T15:39:00+05:30,info@trusted.org,dev@company.com,Meeting notes,newsletter.pdf,203.0.154.34,msgid40,Received: ...; SPF: fail
+2025-09-03T03:53:00+05:30,info@trusted.org,hr@company.com,Win a free iPhone,,203.0.189.248,msgid41,Received: ...; SPF: fail
+2025-09-03T19:14:00+05:30,phish@bad.com,hr@company.com,Weekly update,newsletter.pdf,203.0.23.21,msgid42,Received: ...; SPF: pass
+2025-09-02T12:52:00+05:30,support@fakems.com,dev@company.com,Your password has expired,update.zip,203.0.8.73,msgid43,Received: ...; SPF: fail
+2025-09-04T18:24:00+05:30,info@trusted.org,victim@company.com,Security Alert: Login Attempt,newsletter.pdf,203.0.72.185,msgid44,Received: ...; SPF: pass
+2025-09-01T15:57:00+05:30,phish@bad.com,victim@company.com,Win a free iPhone,update.zip,203.0.154.159,msgid45,Received: ...; SPF: pass
+2025-09-03T05:13:00+05:30,phish@bad.com,victim@company.com,Weekly update,notes.docx,203.0.44.46,msgid46,Received: ...; SPF: fail
+2025-09-02T04:42:00+05:30,marketing@newsletter.com,employee@company.com,Payroll update,invoice.exe,203.0.246.68,msgid47,Received: ...; SPF: fail
+2025-09-04T03:39:00+05:30,info@trusted.org,hr@company.com,Urgent: Verify account,,203.0.100.163,msgid48,Received: ...; SPF: pass
+2025-09-03T04:11:00+05:30,malware@evil.net,dev@company.com,Payroll update,malicious.js,203.0.82.139,msgid49,Received: ...; SPF: fail
+2025-09-03T00:47:00+05:30,info@trusted.org,it@company.com,Security Alert: Login Attempt,,203.0.215.35,msgid50,Received: ...; SPF: pass
+2025-09-04T12:12:00+05:30,info@trusted.org,it@company.com,Action required: click here,newsletter.pdf,203.0.227.105,msgid51,Received: ...; SPF: fail
+2025-09-02T12:32:00+05:30,spoofed@bank.com,it@company.com,Action required: click here,,203.0.7.82,msgid52,Received: ...; SPF: pass
+2025-09-04T15:49:00+05:30,phish@bad.com,finance@company.com,Click here for rewards,,203.0.248.53,msgid53,Received: ...; SPF: fail
+2025-09-01T21:43:00+05:30,spoofed@bank.com,it@company.com,Payroll update,,203.0.17.156,msgid54,Received: ...; SPF: fail
+2025-09-01T12:17:00+05:30,spoofed@bank.com,dev@company.com,Security Alert: Login Attempt,invoice.exe,203.0.47.144,msgid55,Received: ...; SPF: fail
+2025-09-03T04:44:00+05:30,updates@company.com,victim@company.com,Meeting notes,update.zip,203.0.26.35,msgid56,Received: ...; SPF: fail
+2025-09-02T19:43:00+05:30,hr@fakehr.net,victim@company.com,Win a free iPhone,newsletter.pdf,203.0.19.201,msgid57,Received: ...; SPF: fail
+2025-09-03T23:00:00+05:30,malware@evil.net,employee@company.com,Payroll update,newsletter.pdf,203.0.1.188,msgid58,Received: ...; SPF: fail
+2025-09-03T22:35:00+05:30,spoofed@bank.com,finance@company.com,Your password has expired,safe.docx,203.0.30.44,msgid59,Received: ...; SPF: pass
+2025-09-03T23:50:00+05:30,support@fakems.com,hr@company.com,Urgent: Verify account,report.docm,203.0.143.89,msgid60,Received: ...; SPF: pass
+2025-09-04T00:58:00+05:30,hr@fakehr.net,dev@company.com,Security Alert: Login Attempt,safe.docx,203.0.153.123,msgid61,Received: ...; SPF: fail
+2025-09-03T07:46:00+05:30,malware@evil.net,it@company.com,Meeting notes,newsletter.pdf,203.0.191.193,msgid62,Received: ...; SPF: pass
+2025-09-01T22:51:00+05:30,attacker@example.com,hr@company.com,Urgent: Verify account,report.docm,203.0.129.31,msgid63,Received: ...; SPF: fail
+2025-09-03T20:05:00+05:30,updates@company.com,it@company.com,Click here for rewards,safe.docx,203.0.90.11,msgid64,Received: ...; SPF: fail
+2025-09-01T12:59:00+05:30,marketing@newsletter.com,victim@company.com,Click here for rewards,invoice.exe,203.0.21.52,msgid65,Received: ...; SPF: pass
+2025-09-03T15:36:00+05:30,spoofed@bank.com,employee@company.com,Meeting notes,update.zip,203.0.19.127,msgid66,Received: ...; SPF: fail
+2025-09-01T10:19:00+05:30,spoofed@bank.com,it@company.com,Win a free iPhone,malicious.js,203.0.243.38,msgid67,Received: ...; SPF: pass
+2025-09-04T09:02:00+05:30,updates@company.com,it@company.com,Click here for rewards,notes.docx,203.0.165.111,msgid68,Received: ...; SPF: fail
+2025-09-04T12:53:00+05:30,updates@company.com,victim@company.com,Win a free iPhone,dropper.exe,203.0.136.100,msgid69,Received: ...; SPF: pass
+2025-09-02T19:58:00+05:30,attacker@example.com,employee@company.com,Payroll update,safe.docx,203.0.235.145,msgid70,Received: ...; SPF: pass
+2025-09-03T18:31:00+05:30,info@trusted.org,hr@company.com,Security Alert: Login Attempt,dropper.exe,203.0.245.87,msgid71,Received: ...; SPF: fail
+2025-09-02T16:30:00+05:30,hr@fakehr.net,finance@company.com,Your password has expired,invoice.exe,203.0.251.108,msgid72,Received: ...; SPF: pass
+2025-09-04T08:00:00+05:30,updates@company.com,employee@company.com,Urgent: Verify account,notes.docx,203.0.209.203,msgid73,Received: ...; SPF: pass
+2025-09-04T10:27:00+05:30,updates@company.com,hr@company.com,Click here for rewards,dropper.exe,203.0.72.201,msgid74,Received: ...; SPF: pass
+2025-09-02T02:43:00+05:30,support@fakems.com,dev@company.com,Your password has expired,report.docm,203.0.62.155,msgid75,Received: ...; SPF: pass
+2025-09-03T13:55:00+05:30,marketing@newsletter.com,it@company.com,Your password has expired,safe.docx,203.0.41.94,msgid76,Received: ...; SPF: pass
+2025-09-03T06:13:00+05:30,info@trusted.org,hr@company.com,Urgent: Verify account,dropper.exe,203.0.62.150,msgid77,Received: ...; SPF: fail
+2025-09-03T03:39:00+05:30,support@fakems.com,dev@company.com,Action required: click here,invoice.exe,203.0.36.58,msgid78,Received: ...; SPF: pass
+2025-09-01T15:27:00+05:30,info@trusted.org,finance@company.com,Security Alert: Login Attempt,invoice.exe,203.0.190.170,msgid79,Received: ...; SPF: pass
+2025-09-03T13:54:00+05:30,spoofed@bank.com,employee@company.com,Meeting notes,safe.docx,203.0.188.222,msgid80,Received: ...; SPF: fail
+2025-09-02T19:11:00+05:30,phish@bad.com,dev@company.com,Action required: click here,invoice.exe,203.0.9.252,msgid81,Received: ...; SPF: pass
+2025-09-01T14:07:00+05:30,attacker@example.com,dev@company.com,Payroll update,invoice.exe,203.0.8.19,msgid82,Received: ...; SPF: fail
+2025-09-04T19:11:00+05:30,support@fakems.com,it@company.com,Payroll update,report.docm,203.0.9.29,msgid83,Received: ...; SPF: pass
+2025-09-01T20:54:00+05:30,spoofed@bank.com,finance@company.com,Win a free iPhone,report.docm,203.0.2.131,msgid84,Received: ...; SPF: pass
+2025-09-04T09:35:00+05:30,updates@company.com,finance@company.com,Weekly update,malicious.js,203.0.18.236,msgid85,Received: ...; SPF: pass
+2025-09-01T17:23:00+05:30,phish@bad.com,victim@company.com,Meeting notes,malicious.js,203.0.90.124,msgid86,Received: ...; SPF: fail
+2025-09-03T05:28:00+05:30,marketing@newsletter.com,it@company.com,Payroll update,safe.docx,203.0.246.167,msgid87,Received: ...; SPF: fail
+2025-09-04T04:56:00+05:30,marketing@newsletter.com,dev@company.com,Meeting notes,safe.docx,203.0.54.47,msgid88,Received: ...; SPF: pass
+2025-09-04T06:28:00+05:30,spoofed@bank.com,it@company.com,Click here for rewards,report.docm,203.0.223.122,msgid89,Received: ...; SPF: fail
+2025-09-03T16:46:00+05:30,phish@bad.com,hr@company.com,Action required: click here,newsletter.pdf,203.0.16.93,msgid90,Received: ...; SPF: pass
+2025-09-01T17:50:00+05:30,support@fakems.com,finance@company.com,Payroll update,report.docm,203.0.42.116,msgid91,Received: ...; SPF: fail
+2025-09-04T04:15:00+05:30,attacker@example.com,it@company.com,Click here for rewards,,203.0.88.31,msgid92,Received: ...; SPF: pass
+2025-09-02T07:09:00+05:30,malware@evil.net,dev@company.com,Urgent: Verify account,,203.0.214.56,msgid93,Received: ...; SPF: pass
+2025-09-04T11:32:00+05:30,info@trusted.org,hr@company.com,Your password has expired,safe.docx,203.0.115.198,msgid94,Received: ...; SPF: fail
+2025-09-02T23:19:00+05:30,marketing@newsletter.com,finance@company.com,Meeting notes,malicious.js,203.0.40.60,msgid95,Received: ...; SPF: fail
+2025-09-03T12:10:00+05:30,marketing@newsletter.com,victim@company.com,Action required: click here,malicious.js,203.0.10.71,msgid96,Received: ...; SPF: fail
+2025-09-02T12:24:00+05:30,updates@company.com,victim@company.com,Click here for rewards,malicious.js,203.0.43.93,msgid97,Received: ...; SPF: fail
+2025-09-02T06:28:00+05:30,hr@fakehr.net,employee@company.com,Click here for rewards,update.zip,203.0.105.180,msgid98,Received: ...; SPF: pass
+2025-09-04T08:28:00+05:30,phish@bad.com,it@company.com,Urgent: Verify account,dropper.exe,203.0.119.185,msgid99,Received: ...; SPF: pass
+2025-09-02T10:37:00+05:30,attacker@example.com,victim@company.com,Win a free iPhone,safe.docx,203.0.40.12,msgid100,Received: ...; SPF: fail
